@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vander Bay Group | EU-Sino Corporate Advisory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            const logoText = document.getElementById('logo-text');
+            const links = document.querySelectorAll('.nav-link');
+            if (window.scrollY > 20) {
+                nav.classList.add('bg-white', 'border-b', 'border-slate-200', 'py-4');
+                nav.classList.remove('bg-transparent', 'py-6');
+                logoText.classList.add('text-[#0B132B]');
+                logoText.classList.remove('text-white');
+                links.forEach(l => { l.classList.add('text-slate-600'); l.classList.remove('text-slate-300'); });
+            } else {
+                nav.classList.remove('bg-white', 'border-b', 'border-slate-200', 'py-4');
+                nav.classList.add('bg-transparent', 'py-6');
+                logoText.classList.remove('text-[#0B132B]');
+                logoText.classList.add('text-white');
+                links.forEach(l => { l.classList.remove('text-slate-600'); l.classList.add('text-slate-300'); });
+            }
+        });
+    </script>
+</head>
+<body class="text-slate-900 bg-white selection:bg-blue-600 selection:text-white">
+
+    <!-- 1. NAVIGATION -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#0B132B] text-white flex items-center justify-center font-bold text-xl">VB</div>
+                <div>
+                    <span id="logo-text" class="font-bold tracking-widest text-sm lg:text-base text-white transition-colors">
+                        VANDER BAY <span class="font-light">GROUP</span>
+                    </span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#services" class="nav-link text-sm font-medium tracking-wide text-slate-300 hover:text-[#2563EB] transition-colors">Services</a>
+                <a href="#advantage" class="nav-link text-sm font-medium tracking-wide text-slate-300 hover:text-[#2563EB] transition-colors">The GBA Advantage</a>
+                <a href="#contact" class="nav-link text-sm font-medium tracking-wide text-slate-300 hover:text-[#2563EB] transition-colors">Contact</a>
+                <a href="#contact" class="bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-6 py-2.5 text-sm font-medium transition-colors">Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative bg-[#0B132B] pt-40 pb-32 lg:pt-56 lg:pb-48 overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none select-none overflow-hidden">
+            <span class="text-[8rem] lg:text-[16rem] font-bold text-white whitespace-nowrap tracking-widest">展宏图，聚高晟</span>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-8">
+                    Expanding Horizons. <br/>
+                    <span class="text-[#2563EB]">Delivering Excellence.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed font-light max-w-2xl">
+                    The premier EU-Sino corporate advisory firm. We bridge European ambition with the infinite potential of the Greater Bay Area.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-8 py-4 font-medium flex items-center justify-center gap-2 transition-all">
+                        Enter the GBA Market &rarr;
+                    </a>
+                </div>
+                <div class="mt-12 text-slate-500 text-sm tracking-widest uppercase flex gap-4 items-center">
+                    <span>Vander Bay</span>
+                    <span class="w-1 h-1 bg-[#2563EB] rounded-full"></span>
+                    <span>高晟湾</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section id="services" class="py-24 bg-[#F8F9FA]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-[#0B132B] tracking-tight mb-4">Our Core Pillars</h2>
+                <p class="text-slate-500 text-lg max-w-2xl">Elite advisory services designed for seamless cross-border operations.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 border border-slate-100 hover:border-[#2563EB] transition-colors">
+                    <h3 class="text-xl font-bold text-[#0B132B] mb-4">Corporate Structuring</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">High-ticket B2B setup, comprehensive legal entity structuring across Europe and China, and secure banking solutions.</p>
+                </div>
+                <div class="bg-white p-10 border border-slate-100 hover:border-[#2563EB] transition-colors">
+                    <h3 class="text-xl font-bold text-[#0B132B] mb-4">WFOE Operations</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Leveraging our wholly-owned Chinese entity for direct sourcing, localized quality control, and optimized 3PL logistics.</p>
+                </div>
+                <div class="bg-white p-10 border border-slate-100 hover:border-[#2563EB] transition-colors">
+                    <h3 class="text-xl font-bold text-[#0B132B] mb-4">Digital Media Ventures</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Cutting-edge AI content creation and automated digital marketing pipelines tailored for cross-border brand expansion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GBA ADVANTAGE -->
+    <section id="advantage" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-[#0B132B] tracking-tight mb-6">Local Roots, <br/>Global Authority.</h2>
+                    <div class="w-12 h-1 bg-[#2563EB] mb-8"></div>
+                    <div class="space-y-6 text-slate-600 text-lg font-light leading-relaxed">
+                        <p>Most firms simply advise. We operate. Vander Bay Group stands entirely unique by offering both high-level European corporate structuring and grounded, direct execution in China.</p>
+                        <p>Our partners manage both the strategic European hub and the direct operations in Shenzhen/Qianhai. By maintaining our own 100% owned WFOE in China, we remove the middlemen and guarantee supply chain integrity.</p>
+                    </div>
+                </div>
+                <div class="relative h-[400px] bg-[#F8F9FA] border border-slate-100 flex items-center justify-center p-8">
+                   <div class="text-center z-10 space-y-6 w-full">
+                      <div class="flex justify-between items-center border-b border-slate-200 pb-6 px-4">
+                        <span class="text-2xl font-bold text-[#0B132B]">EUROPE</span>
+                        <span class="text-2xl font-bold text-[#2563EB]">&rarr;</span>
+                        <span class="text-2xl font-bold text-[#0B132B]">GREATER BAY</span>
+                      </div>
+                      <p class="text-slate-400 font-mono text-sm">SECURE TRADE CORRIDOR</p>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="py-24 bg-[#0B132B]">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-5xl font-bold text-white tracking-tight mb-6">Ready to cross borders?</h2>
+            <p class="text-xl text-slate-300 font-light mb-12">Connect directly with our managing partners to discuss your corporate strategy.</p>
+            <div class="inline-flex flex-col items-center justify-center bg-white/5 border border-white/10 p-10 backdrop-blur-sm w-full sm:w-auto">
+                <span class="text-slate-400 text-sm tracking-widest uppercase mb-4">Direct Access</span>
+                <a href="mailto:contact@vanderbay.com" class="text-3xl sm:text-4xl font-bold text-white hover:text-[#2563EB] transition-colors">
+                    contact@vanderbay.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#060a16] py-8 border-t border-white/5 text-center">
+        <p class="text-slate-500 text-sm">&copy; 2026 Vander Bay Group (高晟湾). All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
